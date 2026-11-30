@@ -15,3 +15,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+
+# Rapport technique : non publié pour le moment
+rapport_technique.md
+rapport_technique.pdf
