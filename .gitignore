@@ -1,0 +1,17 @@
+# Anciennes mesures invalides (prétraitement / modèle incohérents) — conservées en local uniquement
+archive/
+
+# Données et artefacts régénérables
+data/
+AI_Deployment_TP/
+*.onnx
+*.onnx.data
+*.engine
+*.pth
+trt_cache/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
