@@ -33,8 +33,7 @@ PyTorch *eager* (non compilé) est aussi mesuré sur CPU et GPU comme ligne de b
 04_GPU_TorchCompile.ipynb       Pipeline GPU 2 (+ ligne de base PyTorch eager GPU)
 05_comparaison_resultats.ipynb  Statistiques et graphiques comparatifs
 results/                        Mesures brutes par répétition, statistiques, logits, environnement
-figures/                        Graphiques utilisés dans le rapport
-rapport_technique.md / .pdf     Rapport technique
+figures/                        Graphiques comparatifs
 ```
 
 ## Protocole de mesure
@@ -89,5 +88,3 @@ Google Colab, Tesla T4 / Intel Xeon 2 vCPU, batch size 1, moyenne ± écart-type
   logits inférieurs à 2·10⁻⁵ en FP32.
 * **Stabilité** : les mesures GPU compilées sont stables (CV de 1 à 2 %). Les mesures CPU sont bruitées
   (CV de 17 à 27 %), car les vCPU de la VM Colab sont partagés.
-
-L'analyse complète est dans le [rapport technique](rapport_technique.pdf) ([version Markdown](rapport_technique.md)).
