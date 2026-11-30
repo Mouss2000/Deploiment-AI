@@ -1,0 +1,21 @@
+{
+  "stem": "cpu_torchcompile",
+  "pipeline": "CPU torch.compile",
+  "device": "CPU",
+  "backend": "PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)",
+  "date": "2026-11-30T21:35:23",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "cuda": null,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "vcpu": 2,
+  "torch_threads": 2,
+  "gpu": null,
+  "energy_method": null,
+  "n_images": 50,
+  "batch_size": 1,
+  "repetitions": 5,
+  "warmup": 10,
+  "compile_s": 36.18371557199998
+}

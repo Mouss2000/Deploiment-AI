@@ -1,0 +1,22 @@
+{
+  "stem": "gpu_tensorrt_fp32",
+  "pipeline": "GPU TensorRT FP32",
+  "device": "GPU",
+  "backend": "ONNX + TensorRT 11.5.0.63 (FP32)",
+  "date": "2026-11-30T21:47:30",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cuda": "13.0",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "vcpu": 2,
+  "torch_threads": 2,
+  "gpu": "Tesla T4",
+  "energy_method": "nvml_energy_counter",
+  "n_images": 50,
+  "batch_size": 1,
+  "repetitions": 5,
+  "warmup": 10,
+  "build_s": 7.603742575999945,
+  "tensorrt": "11.5.0.63"
+}

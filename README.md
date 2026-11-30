@@ -64,18 +64,30 @@ En local (hors Colab), les notebooks utilisent `./AI_Deployment_TP/` à la place
 
 ## Résultats
 
-> **À compléter après exécution** — remplir à partir de `results/results_summary.csv`.
+Google Colab, Tesla T4 / Intel Xeon 2 vCPU, batch size 1, moyenne ± écart-type sur 5 répétitions de 50 images
+(détail : [`results/results_summary.csv`](results/results_summary.csv)).
 
-| Pipeline | Débit (images/s) | Latence (ms/image) | Top-1 | Accord avec PyTorch | Énergie (mJ/image) |
+| Pipeline | Débit (images/s) | Latence (ms/image) | Top-1 | Accord avec PyTorch | Énergie GPU (mJ/image) |
 |---|---:|---:|---:|---:|---:|
-| CPU — ONNX + OpenVINO | | | | | n.d. |
-| CPU — torch.compile | | | | | n.d. |
-| GPU — ONNX + TensorRT FP32 | | | | | |
-| GPU — torch.compile | | | | | |
+| CPU — ONNX + OpenVINO | 15,0 ± 2,5 | 68,5 ± 14,8 | 98 % | 100 % | n.d. |
+| CPU — torch.compile | 8,3 ± 2,0 | 126,1 ± 32,1 | 98 % | 100 % | n.d. |
+| GPU — ONNX + TensorRT FP32 | **642,6 ± 14,7** | **1,56 ± 0,04** | 98 % | 100 % | **107,0 ± 1,8** |
+| GPU — torch.compile | 344,5 ± 4,7 | 2,90 ± 0,04 | 98 % | 100 % | 202,8 ± 3,7 |
+| *GPU — TensorRT FP16 (variante)* | *1 057,3 ± 204,9* | *0,98 ± 0,24* | *98 %* | *100 %* | *55,5 ± 3,8* |
 
 ![Débit](figures/throughput.png)
 ![Latence](figures/latency.png)
 
 ## Principales conclusions
 
-> **À compléter après exécution.** Voir [`rapport_technique.md`](rapport_technique.md) pour l'analyse complète.
+* **GPU** : TensorRT est 1,9× plus rapide que torch.compile et consomme 1,9× moins d'énergie par image.
+  En FP16, il gagne encore 1,65× sans changer aucune prédiction.
+* **CPU** : OpenVINO est 1,8× plus rapide que torch.compile, qui ne fait pas mieux que PyTorch non compilé dans cette
+  configuration.
+* **GPU contre CPU** : environ 43× plus d'images par seconde avec le meilleur pipeline GPU.
+* **Qualité** : les sept configurations donnent exactement les mêmes 50 prédictions (Top-1 98 %), avec des écarts de
+  logits inférieurs à 2·10⁻⁵ en FP32.
+* **Stabilité** : les mesures GPU compilées sont stables (CV de 1 à 2 %). Les mesures CPU sont bruitées
+  (CV de 17 à 27 %), car les vCPU de la VM Colab sont partagés.
+
+L'analyse complète est dans le [rapport technique](rapport_technique.pdf) ([version Markdown](rapport_technique.md)).

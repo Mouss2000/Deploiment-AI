@@ -1,0 +1,6 @@
+pipeline,device,run,total_ms,latency_ms_per_image,throughput_images_s,top1_accuracy_pct,agreement_with_reference_pct,max_abs_logit_diff,avg_power_w,idle_power_w,energy_mj_per_image,dynamic_energy_mj_per_image,energy_window_s,backend
+CPU torch.compile,CPU,1,8403.20936399985,168.064187279997,5.950107611766139,98.0,100.0,1.049041748046875e-05,,,,,,PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)
+CPU torch.compile,CPU,2,4815.850750999971,96.31701501999942,10.382381553169587,98.0,100.0,1.049041748046875e-05,,,,,,PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)
+CPU torch.compile,CPU,3,5864.3795559999035,117.28759111999807,8.526051140200249,98.0,100.0,1.049041748046875e-05,,,,,,PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)
+CPU torch.compile,CPU,4,7538.97783299999,150.7795566599998,6.6321988348523195,98.0,100.0,1.049041748046875e-05,,,,,,PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)
+CPU torch.compile,CPU,5,4892.188745999874,97.84377491999749,10.220374273352144,98.0,100.0,1.049041748046875e-05,,,,,,PyTorch 2.14.1+cpu torch.compile / Inductor (FP32)

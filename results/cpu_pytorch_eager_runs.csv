@@ -1,0 +1,6 @@
+pipeline,device,run,total_ms,latency_ms_per_image,throughput_images_s,top1_accuracy_pct,agreement_with_reference_pct,max_abs_logit_diff,avg_power_w,idle_power_w,energy_mj_per_image,dynamic_energy_mj_per_image,energy_window_s,backend
+CPU PyTorch eager,CPU,1,8314.075151999987,166.28150303999973,6.013898008604395,98.0,100.0,0.0,,,,,,PyTorch 2.14.1+cpu eager (référence)
+CPU PyTorch eager,CPU,2,4412.82232399999,88.2564464799998,11.330617081060641,98.0,100.0,0.0,,,,,,PyTorch 2.14.1+cpu eager (référence)
+CPU PyTorch eager,CPU,3,5630.466940999895,112.6093388199979,8.880258160457412,98.0,100.0,0.0,,,,,,PyTorch 2.14.1+cpu eager (référence)
+CPU PyTorch eager,CPU,4,7087.496697000006,141.74993394000012,7.054677009043826,98.0,100.0,0.0,,,,,,PyTorch 2.14.1+cpu eager (référence)
+CPU PyTorch eager,CPU,5,4420.554172000038,88.41108344000077,11.31079906603157,98.0,100.0,0.0,,,,,,PyTorch 2.14.1+cpu eager (référence)
