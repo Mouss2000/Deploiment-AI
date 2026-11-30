@@ -16,6 +16,5 @@ __pycache__/
 .venv/
 venv/
 
-# Rapport technique : non publié pour le moment
+# Source Markdown du rapport : non publiée (seul le PDF est versionné)
 rapport_technique.md
-rapport_technique.pdf
